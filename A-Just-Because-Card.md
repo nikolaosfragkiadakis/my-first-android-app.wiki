@@ -1,1 +1,1 @@
-Welcome to the my-first-android-app wiki!
+Welcome to my first android app wiki!
